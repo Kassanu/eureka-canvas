@@ -407,7 +407,7 @@ Outputs to `dist/`:
 npm run test
 ```
 
-Tests live in `src/**/*.spec.ts`. The test setup uses Vitest + jsdom + `@vue/test-utils`.
+Tests live in `src/**/*.spec.ts`. The test setup uses Vitest + jsdom.
 
 ### Local testing in another project
 
